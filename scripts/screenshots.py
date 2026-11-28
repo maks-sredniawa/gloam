@@ -432,7 +432,7 @@ def main() -> int:
     # Prepended rather than written into [e2e.SCENES], because the two scripts want different things
     # from the same scene: the inset matrix asks whether the window is clipped, which no background
     # changes, and a listing asks whether it looks usable over a page. Injecting it here also keeps
-    # the nightly runnable on an emulator with no browser to answer a `VIEW` intent.
+    # the edge-to-edge matrix runnable on an emulator with no browser to answer a `VIEW` intent.
     #
     # `family == "floating"` rather than the scene's name: a window drawn over other apps is exactly
     # the set that wants something under it, and that is what the family means.
